@@ -1,7 +1,7 @@
 services:
     postgres:
         container_name: postgres_container
-        image: postgres:18.1
+        image: postgres:19.0
         command:
             - "postgres"
             - "-c"
@@ -36,9 +36,9 @@ services:
             POSTGRES_DB: "salary_calc_demo"
             POSTGRES_USER: "salary_calc_demo_user"
             POSTGRES_PASSWORD: "salary_calc_demo_user_pwd"
-            PGDATA: "/var/lib/postgresql/18/docker/pgdata"
+            PGDATA: "/var/lib/postgresql/19/docker/pgdata"
         volumes:
-            - salary-calc-data:/var/lib/postgresql/18/docker
+            - salary-calc-data:/var/lib/postgresql/19/docker
         ports:
             - "5432:5432"
         healthcheck:

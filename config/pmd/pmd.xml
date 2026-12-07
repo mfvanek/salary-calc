@@ -10,6 +10,7 @@
         <exclude name="UnitTestAssertionsShouldIncludeMessage"/>
         <exclude name="GuardLogStatement"/>
         <exclude name="EnumComparison"/>
+        <exclude name="ControlFlowInTest"/>
     </rule>
 
     <rule ref="category/java/bestpractices.xml/AbstractClassWithoutAbstractMethod">
@@ -30,6 +31,7 @@
         <exclude name="CommentDefaultAccessModifier"/>
         <exclude name="LongVariable"/>
         <exclude name="ShortVariable"/>
+        <exclude name="LocalVariableDeclarationShouldBeAtStartOfBlock"/>
     </rule>
 
     <rule ref="category/java/codestyle.xml/ClassNamingConventions">

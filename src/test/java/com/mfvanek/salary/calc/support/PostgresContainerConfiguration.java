@@ -15,7 +15,7 @@ import org.testcontainers.utility.DockerImageName;
 @TestConfiguration(proxyBeanMethods = false)
 public class PostgresContainerConfiguration {
 
-    public static final String PG_IMAGE = "postgres:18.1";
+    public static final String PG_IMAGE = "postgres:19.0";
 
     /**
      * Creates a new (not started) PostgreSQL container with common settings.
