@@ -4,7 +4,7 @@ This file provides guidance to Claude Code (claude.ai/code) when working with co
 
 ## Project
 
-Demo Spring Boot 4 app (Java 25, Maven) for salary calculation backed by PostgreSQL 18. Single module, base package `com.mfvanek.salary.calc`.
+Demo Spring Boot 4 app (Java 25, Maven) for salary calculation backed by PostgreSQL 19. Single module, base package `com.mfvanek.salary.calc`.
 
 ## Commands
 
